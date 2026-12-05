@@ -1,0 +1,19 @@
+# Data: never commit (RespDB .db is 613 MB)
+data/
+*.db
+*.sqlite
+
+# Papers (copyrighted PDFs)
+papers/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Mac
+.DS_Store
